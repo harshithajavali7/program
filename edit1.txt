@@ -1,0 +1,12 @@
+************************************* Invoked: Sun Sep 27 13:10:33 2026
+[0] Arguments: C:\Users\harsh\Downloads\msys2-x86_64-20260611.exe
+[8] Operations sanity check succeeded.
+[9] Warning: Cannot create lock file "C:\Users\harsh\AppData\Local\Temp\msys2-x86_64-202606111234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[34] UnableToStart : Unable to start installer : Another msys2-x86_64-20260611 instance is already running. Wait until it finishes, close it, or restart your system.
+************************************* Invoked: Sun Sep 27 13:10:33 2026
+[0] Arguments: C:\Users\harsh\Downloads\msys2-x86_64-20260611.exe
+[7] Operations sanity check succeeded.
+[8] Warning: Cannot create lock file "C:\Users\harsh\AppData\Local\Temp\msys2-x86_64-202606111234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[46] UnableToStart : Unable to start installer : Another msys2-x86_64-20260611 instance is already running. Wait until it finishes, close it, or restart your system.
